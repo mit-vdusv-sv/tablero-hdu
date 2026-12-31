@@ -1,0 +1,18 @@
+name = "pizarra-hdu-push"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+account_id = "REEMPLAZAR_CUENTA"
+workers_dev = true
+
+[triggers]
+crons = ["*/10 * * * *"]
+
+[[kv_namespaces]]
+binding = "SUBS"
+id = "REEMPLAZAR_KV_INDEPENDIENTE"
+
+[vars]
+ALLOWED_ORIGIN = "https://REEMPLAZAR_USUARIO.github.io"
+APPS_SCRIPT_URL = "https://script.google.com/macros/s/REEMPLAZAR_ID_HDU/exec"
+VAPID_SUBJECT = "mailto:REEMPLAZAR"
+MAX_SUBS = "100"
